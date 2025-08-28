@@ -1,0 +1,11 @@
+steps:
+  - name: 'gcr.io/cloud-builders/gcloud'
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        gcloud run deploy cloud-run-ex \
+          --region=africa-south1 \
+          --allow-unauthenticated \
+          --source=. \
+          
